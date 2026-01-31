@@ -1,0 +1,86 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+    background-color: #0c2462;
+    color: white;
+    padding: 25px;
+}
+
+header h1 {
+    text-align: center;
+    font-size: 50px;
+    padding: 0;
+    margin: 0;
+}
+
+.container {
+    width: 90%;
+    max-width: 2000px;
+    margin: 0 auto;
+    list-style: none;
+    margin-top: 30px;
+}
+
+.recipe {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, .3);
+    margin: 30px;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.recipe #image {
+    width: 350px;
+    height: 250px;
+}
+
+#title {
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+#info {
+    font-size: 20px;
+    margin: 10px;
+}
+
+.recipe #link {
+    text-decoration: none;
+    background-color: #0c2462;
+    color: white;
+    width: 200px;
+    text-align: center;
+    padding: 20px;
+    font-size: 22px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background-color .3s ease;
+}
+
+.recipe #link:hover {
+    background-color: #0c308b;
+}
+
+@media screen and (max-width: 1200px) {
+    .recipe {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .recipe #image {
+        width: 100%;
+        height: auto;
+    }
+
+    .recipe #link {
+        margin-bottom: 10px;
+        width: 100%;
+    }
+}
